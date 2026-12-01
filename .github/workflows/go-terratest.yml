@@ -14,7 +14,7 @@ permissions: {}
 
 jobs:
   fetch-secrets:
-    uses: ministryofjustice/modernisation-platform-github-actions/.github/workflows/aws-secrets-management.yml@5ec14e836f3de882a84f1c0b919645846a9d4f8e # v6.2.13
+    uses: ministryofjustice/modernisation-platform-github-actions/.github/workflows/aws-secrets-management.yml@e871a076bef153a7d88291992f745cff81b54443 # v6.5.1
     permissions:
       id-token: write
       contents: read
@@ -36,7 +36,7 @@ jobs:
           persist-credentials: false
 
       - name: Decrypt Secrets
-        uses: ministryofjustice/modernisation-platform-github-actions/decrypt-secrets@5ec14e836f3de882a84f1c0b919645846a9d4f8e # v6.2.13
+        uses: ministryofjustice/modernisation-platform-github-actions/decrypt-secrets@e871a076bef153a7d88291992f745cff81b54443 # v6.5.1
         with:
           environment_management: ${{ needs.fetch-secrets.outputs.environment_management}}
           PASSPHRASE: ${{ secrets.PASSPHRASE }}
@@ -54,7 +54,7 @@ jobs:
           role-session-name: terratest-oidc
           aws-region: ${{ env.AWS_REGION }}
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: 1.27
           check-latest: true
