@@ -1,5 +1,3 @@
-# trivy:ignore:AVD-AWS-0088
-# trivy:ignore:AVD-AWS-0132
 resource "aws_s3_bucket" "cloudtrail_s3_bucket" {
   # checkov:skip=CKV_AWS_18: Ephemeral bucket used for tests
   # checkov:skip=CKV_AWS_21
