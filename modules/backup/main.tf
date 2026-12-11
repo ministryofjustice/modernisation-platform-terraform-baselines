@@ -186,7 +186,6 @@ resource "aws_backup_selection" "non_production" {
 }
 
 # SNS topic
-# trivy:ignore:avd-aws-0136
 resource "aws_sns_topic" "backup_failure_topic" {
   kms_master_key_id = aws_kms_key.backup_alarms_multi_region.id
   name              = var.backup_aws_sns_topic_name

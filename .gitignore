@@ -3,6 +3,5 @@
 .idea
 .terraform/
 .terraform.lock.hcl
-.tfsec
 *.tfstate*
 megalinter-reports
